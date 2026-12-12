@@ -21,3 +21,9 @@ Python kurmanıza gerek yoktur. Sağ taraftaki **Releases** bölümünden `YouTu
    ```bash
    python main.py
    ```
+## 🛡️ Güvenlik ve Virüs Taraması
+Bu yazılım tamamen açık kaynaklıdır ve hiçbir zararlı kod içermez. Kurulum dosyasının güncel güvenlik taraması sonuçlarını aşağıdaki bağlantıdan inceleyebilirsiniz:
+
+[![VirusTotal Sonucu](https://shields.io)](https://www.virustotal.com/gui/file/58362417c4fcc2673d91678e4a85a4fe5dcef24d73296dfc5c3ebd3e40b4881e?nocache=1)
+
+> **Not:** Uygulamada ücretli bir dijital sertifika (Code Signing) bulunmadığı için Windows SmartScreen ilk açılışta *"Bilinmeyen yayımcı"* uyarısı verebilir. Bu durum programın zararlı olduğu anlamına gelmez; *"Ek bilgi -> Yine de çalıştır"* diyerek güvenle kurabilirsiniz.
